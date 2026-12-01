@@ -37,7 +37,7 @@ export function Skills() {
             codebase reliability.
           </>
         }
-        description="I engineer commercial WordPress software products, cross-platform React Native mobile apps connected via Headless WordPress REST APIs, lean Shopify Liquid storefronts, and fault-tolerant API integrations—accelerated with AI-assisted development workflows."
+        description="I build commercial WordPress software products, custom Gutenberg blocks, cross-platform React Native mobile apps connected via WordPress REST APIs, and lean Shopify Liquid storefronts—accelerated by AI-powered engineering workflows."
       />
 
       <Reveal className="mt-16 grid grid-cols-1 gap-6 lg:grid-cols-12">

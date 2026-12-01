@@ -20,7 +20,7 @@ export function FaqSection() {
               layout="stacked"
               eyebrow="// questions & answers"
               title="Technical insights."
-              description="Common questions about WordPress VIP standards, API integrations, and software collaboration."
+              description="Common questions about WordPress Coding Standards (WPCS), API integrations, React Native apps, and engineering workflows."
             />
 
             <Reveal delay={0.05}>

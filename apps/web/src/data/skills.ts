@@ -5,64 +5,111 @@ export const skillAreas: SkillArea[] = [
     id: 'wordpress-engineering',
     label: 'WordPress Core & Product Engineering',
     summary:
-      'I engineer commercial WordPress software products—marketplaces, platform builders, and OOP plugins—built with strict PSR-4 autoloading, modular services, and WordPress VIP security standards.',
+      'I build commercial WordPress themes, modular OOP PHP 8+ plugins, marketplaces, and platform builders following strict WordPress Coding Standards (WPCS/PHPCS) and security best practices.',
     tools: [
-      { name: 'Commercial Product & OOP Plugins', description: 'PSR-4 Autoloading, Dependency Injection, Freelance Marketplaces, Platform Builders & Action/Filter Lifecycles' },
-      { name: 'Standards & Security', description: 'WordPress VIP Guidelines, Nonce & Capability Verification, Data Sanitization/Escaping, Zero SQLi/XSS' },
-      { name: 'Headless REST & GraphQL APIs', description: 'Custom Versioned WP REST API Endpoints, JWT Auth, WPGraphQL Schemas & Mobile-Ready Data Contracts' },
-      { name: 'ACF Block Ecosystems', description: 'Custom Block Suites (Advanced Custom Fields Pro, PHP Rendering, Field Groups, Dynamic Content)' },
-      { name: 'High Concurrency & Database', description: 'MySQL Query Tuning, Custom Indexed Tables, Transients API, Redis Object Caching & BuddyBoss Optimization' },
+      {
+        name: 'Commercial Products & OOP Plugins',
+        description: 'PHP 8+ (OOP), Commercial Themes & Plugins, Marketplaces, Platform Builders & CodeCanyon Delivery',
+      },
+      {
+        name: 'Gutenberg & ACF Development',
+        description: 'Custom Gutenberg Blocks (React, TypeScript, ES6+, Tailwind CSS), ACF Dynamic Content & Custom Post Types',
+      },
+      {
+        name: 'Headless REST & GraphQL APIs',
+        description: 'Custom WordPress REST API Endpoints, GraphQL Integrations, JWT Auth & Headless CMS Architectures',
+      },
+      {
+        name: 'Performance & Security Hardening',
+        description: 'MySQL Indexing, Caching, CDNs, Sub-250ms TTFB, 95+ Lighthouse Scores, WPCS/PHPCS & SQLi/XSS Mitigation',
+      },
     ],
   },
   {
     id: 'mobile-headless',
-    label: 'React Native & Headless Mobile',
+    label: 'React Native & Modern Frontend',
     summary:
-      'I build production cross-platform iOS & Android mobile applications powered by Headless WordPress REST APIs and WPGraphQL, delivering native 60fps experiences synchronized with web ecosystems.',
+      'I build production cross-platform iOS & Android mobile apps integrated with WordPress backends via secure REST APIs, alongside modern web interfaces in React, Next.js, and TypeScript.',
     tools: [
-      { name: 'Cross-Platform Mobile Apps', description: 'React Native (iOS & Android), TypeScript, Native Navigation, Push Notifications & App Store Delivery' },
-      { name: 'Headless WordPress Integration', description: 'Custom WordPress REST APIs, WPGraphQL / WooGraphQL, Tokenized JWT Auth & Real-Time Data Sync' },
-      { name: 'State & Offline Resilience', description: 'Redux Toolkit, Apollo Client, Optimistic UI Updates, Secure Local Storage & API Caching' },
-      { name: 'Marketplace & Commerce Flows', description: 'Mobile Job/Service Feeds, Proposals, Messaging, Tokenized Checkouts & Order Tracking' },
+      {
+        name: 'Cross-Platform Mobile Apps',
+        description: 'React Native (iOS & Android), TypeScript, JavaScript (ES6+) & Unified Web-to-Mobile Workflows',
+      },
+      {
+        name: 'WordPress-to-Mobile Sync',
+        description: 'Secure REST APIs, GraphQL, Tokenized Authentication, Real-Time Feeds & Marketplace Messaging',
+      },
+      {
+        name: 'Modern Web Frameworks',
+        description: 'React, Next.js, Gutenberg, Tailwind CSS, Bootstrap, HTML5/CSS3 & Cross-Device Responsive UI',
+      },
+      {
+        name: 'Search & Community Ecosystems',
+        description: 'BuddyBoss Customization, Advanced AJAX Search & Filtration Systems & Dynamic Client Portals',
+      },
     ],
   },
   {
     id: 'shopify-ecommerce',
     label: 'Shopify & E-Commerce Engineering',
     summary:
-      'I prioritize clean, native Shopify OS 2.0 Liquid code over app bloat, engineering features directly into the theme for sub-second page loads.',
+      'I engineer clean, conversion-focused Shopify Theme 2.0 storefronts and custom WooCommerce plugins without relying on heavy third-party app bloat.',
     tools: [
-      { name: 'Liquid Development', description: 'Online Store 2.0 (OS 2.0) Architecture, Custom Sections, Blocks, App Blocks & Theme App Extensions' },
-      { name: 'Cart & Storefront Workflows', description: 'AJAX Mini-Carts, Dynamic Variant Selectors, Custom Product Upsells, Storefront API (GraphQL)' },
-      { name: 'WooCommerce Custom Pipelines', description: 'Bespoke Checkout Modifiers, Custom Database Tables for B2B Wholesale Pricing, Subscriptions Hooking' },
-      { name: 'Performance Optimization', description: 'Asset minification, native image rendering, Core Web Vitals optimization (LCP/CLS under 100ms)' },
+      {
+        name: 'Shopify Theme 2.0 (Liquid)',
+        description: 'Custom Liquid Themes, Modular Sections, Subscription Models, Multi-Currency Support & Store Migrations',
+      },
+      {
+        name: 'WooCommerce Customizations',
+        description: 'Workflow Automation Plugins (+30% Efficiency), Custom Order Management, Bulk Pricing & Dynamic Checkout Logic',
+      },
+      {
+        name: 'Payment & Third-Party APIs',
+        description: 'Stripe, PayPal, REST APIs, GraphQL, Accounting & Booking Bridges with Reliable Webhook Handling',
+      },
+      {
+        name: 'SEO & Speed Optimization',
+        description: 'Lightweight Tailwind CSS Refactoring, Technical SEO Optimization & Up to 40% Faster Page Loads',
+      },
     ],
   },
   {
-    id: 'enterprise-apis',
-    label: 'Enterprise APIs & AI Workflows',
+    id: 'devops-ai-workflows',
+    label: 'AI-Powered Workflows & DevOps',
     summary:
-      'I pair idempotent backend automations and resilient webhook queues with AI-assisted rapid development workflows to accelerate architecture, delivery, and QA at scale.',
+      'I combine disciplined DevOps practices and Agile collaboration with AI-powered engineering tools to accelerate prototyping, boilerplate generation, and clean releases.',
     tools: [
-      { name: 'AI-Assisted Rapid Engineering', description: 'AI-Accelerated Architecture Prototyping, Automated Code Scaffolding, Refactoring & Regression QA Workflows' },
-      { name: 'Financial & Accounting Sync', description: 'Stripe API (Idempotent Webhooks), PayPal, QuickBooks Online SDK, Xero' },
-      { name: 'Vertical Integrations', description: 'Streamline VRS (Property Management), Trackabi (Time & Payroll ERP), HubSpot CRM, Zapier Webhooks' },
-      { name: 'Backend & Infrastructure', description: 'Node.js, TypeScript, PostgreSQL, GitHub Actions (CI/CD), Docker, WP Engine & Cloudflare Edge' },
+      {
+        name: 'AI-Powered Rapid Development',
+        description: 'Claude, Antigravity & Cursor for Rapid Prototyping, Boilerplate Generation, Refactoring & Faster Delivery',
+      },
+      {
+        name: 'DevOps & Engineering Tooling',
+        description: 'Git, Docker, CI/CD Pipelines, Composer, Webpack, WP-CLI, PHPCS & Peer Code Reviews',
+      },
+      {
+        name: 'Hosting & Cloud Platforms',
+        description: 'AWS, WP Engine, Cloudways, CDN Optimization & Production Release Management',
+      },
+      {
+        name: 'Agile Delivery & Leadership',
+        description: 'Agile/Scrum, Jira, ClickUp, Asana, Technical Documentation, Stakeholder Alignment & Junior Mentoring',
+      },
     ],
   },
 ];
 
 export const alsoFluent = [
+  'PHP 8+ (OOP)',
+  'TypeScript',
+  'React & Next.js',
   'React Native',
-  'WordPress REST API',
-  'AI-Assisted Workflows',
-  'Commercial Product Architecture',
-  'WPGraphQL & WooGraphQL',
-  'Redis Transient Caching',
-  'Cloudflare & CDN Edge',
-  'WP Engine EverCache',
-  'ACF Pro Field Architectures',
-  'ETL Data Migration',
-  '301 Redirection Mapping',
-  'GitHub Actions CI/CD',
+  'Gutenberg',
+  'Shopify Theme 2.0',
+  'WooCommerce',
+  'Tailwind CSS',
+  'WPCS / PHPCS',
+  'Docker & CI/CD',
+  'WP-CLI & Composer',
+  'Claude · Antigravity · Cursor',
 ];

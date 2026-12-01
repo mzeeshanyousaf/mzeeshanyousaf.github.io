@@ -2,7 +2,7 @@
   "name": "mzeeshanyousaf-monorepo",
   "version": "1.0.2",
   "private": true,
-  "description": "Portfolio website for M. Zeeshan Yousaf — Senior Software Engineer",
+  "description": "Portfolio website for M. Zeeshan Yousaf — Experienced Software Engineer",
   "workspaces": [
     "apps/*"
   ],

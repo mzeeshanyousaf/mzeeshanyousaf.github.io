@@ -8,10 +8,10 @@ import { Reveal } from '../ui/Reveal';
 import { processSteps } from '../../data/process';
 
 const principles = [
-  { label: 'Code Standards', value: 'WordPress VIP, PSR-4 & OS 2.0' },
+  { label: 'Code Standards', value: 'WPCS / PHPCS, OOP PHP 8+ & OS 2.0' },
   { label: 'Mobile & Headless', value: 'React Native + WP REST API' },
-  { label: 'Delivery Velocity', value: 'AI-Assisted Rapid Workflows' },
-  { label: 'Quality Gate', value: 'OWASP Hardened & Zero Regressions' },
+  { label: 'AI-Powered Velocity', value: 'Claude, Antigravity & Cursor' },
+  { label: 'Quality Gate', value: '95+ Lighthouse & Security Hardened' },
 ];
 
 export function Process() {
@@ -34,7 +34,7 @@ export function Process() {
                   predictable execution.
                 </>
               }
-              description="A battle-tested 6-step engineering methodology engineered for zero regressions. From schema planning and API spikes to update-safe VIP codebases and edge caching, every phase is validated on staging with documented benchmarks and automated test gates."
+              description="A disciplined 6-step engineering methodology built for clean, maintainable delivery. From technical specs and API spikes to WPCS-compliant codebases and performance tuning, every phase is validated on staging with clear benchmarks and peer code reviews."
             />
 
             <Reveal delay={0.05}>

@@ -18,7 +18,7 @@ const socials = [
 
 const details = [
   { label: 'Direct Response', value: 'Within 24 Hours' },
-  { label: 'Current Location', value: 'Lahore, Pakistan · UTC+5' },
+  { label: 'Current Location', value: 'Lahore, Punjab, Pakistan · UTC+5' },
   { label: 'Work Mode', value: 'Remote / Hybrid / On-site' },
 ];
 
@@ -59,7 +59,7 @@ export function Contact() {
                 Have a <span className="text-gradient">mission-critical</span> project or role?
               </h2>
               <p className="mt-6 max-w-md text-base leading-relaxed text-muted sm:text-lg">
-                Whether you need a Senior WordPress &amp; Mobile Product Engineer, a custom OOP PHP architect, or a React Native + WordPress REST API specialist — let’s build together.
+                Whether you need an experienced Software Engineer for commercial WordPress products, custom OOP PHP &amp; Shopify development, or React Native + WordPress REST API apps — let’s build together.
               </p>
 
               <div className="mt-8 flex flex-col gap-5">
@@ -121,7 +121,7 @@ export function Contact() {
 
         <footer className="mt-14 flex flex-col-reverse gap-6 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-xs text-muted">
-            © {new Date().getFullYear()} Muhammad Zeeshan Yousaf · Senior Software Engineer
+            © {new Date().getFullYear()} Muhammad Zeeshan Yousaf · Software Engineer
           </p>
           <div className="flex items-center gap-6">
             <ul className="flex items-center gap-5">

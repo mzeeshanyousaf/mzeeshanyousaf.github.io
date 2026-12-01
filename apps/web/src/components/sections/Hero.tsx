@@ -68,7 +68,7 @@ export function Hero() {
           <div className="mt-14 grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-10">
             <motion.div variants={item} className="order-2 lg:order-1 lg:col-span-6 lg:pt-10">
               <p className="max-w-xl text-xl leading-relaxed text-muted">
-                I engineer commercial WordPress software products, cross-platform React Native mobile apps powered by WordPress REST APIs, and lean Shopify Liquid storefronts—leveraging AI-assisted rapid development workflows to ship scalable systems built for speed and enterprise reliability.
+                I’m an experienced Software Engineer building commercial WordPress software products, cross-platform React Native mobile apps powered by WordPress REST APIs, and lean Shopify Liquid storefronts—leveraging AI-powered engineering workflows with Claude, Antigravity, and Cursor for rapid development and boilerplate acceleration.
               </p>
               {ctas}
             </motion.div>
@@ -95,14 +95,14 @@ export function Hero() {
             variants={item}
             className="display text-4xl leading-[1.05] text-fg sm:text-5xl lg:text-6xl xl:text-7xl"
           >
-            Engineering <span className="text-gradient">high-performance</span> AI-powered products.
+            Engineering <span className="text-gradient">scalable</span> web &amp; mobile products.
           </motion.h1>
           <motion.p variants={item} className="mt-8 max-w-xl text-lg leading-relaxed text-muted">
-            I’m <span className="text-fg font-semibold">Muhammad Zeeshan Yousaf</span> — an AI-powered Senior Software Engineer specializing in commercial WordPress software products, custom OOP PHP plugins, cross-platform <span className="text-fg font-medium">React Native mobile apps</span> connected via Headless WordPress REST APIs, and Shopify Liquid engineering. Powered by <span className="text-fg font-medium">AI-assisted rapid development workflows</span>, I accelerate architecture and product delivery without compromising speed, security, or zero-downtime reliability.
+            I’m <span className="text-fg font-semibold">Muhammad Zeeshan Yousaf</span> — an experienced <span className="text-fg font-medium">Software Engineer</span> with 4+ years of expertise building commercial WordPress software products, modular OOP PHP plugins, custom Gutenberg blocks, cross-platform <span className="text-fg font-medium">React Native mobile apps</span> powered by Headless WordPress REST APIs, and Shopify Liquid storefronts. Using <span className="text-fg font-medium">AI-powered engineering workflows</span> (Claude, Antigravity, and Cursor) for rapid development and boilerplate automation, I ship fast, secure, production-ready digital ecosystems.
           </motion.p>
           {ctas}
           <motion.p variants={item} className="mt-12 font-mono text-xs text-muted">
-            Currently <span className="text-fg font-medium">SSE – WordPress Engineer @ Amentotech</span>
+            <span className="text-fg font-medium">SE – WordPress Engineer @ Amentotech</span> · May 2025 – Dec 2026
           </motion.p>
         </motion.div>
 

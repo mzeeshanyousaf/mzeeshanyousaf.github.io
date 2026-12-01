@@ -2,23 +2,23 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Muhammad Zeeshan Yousaf | Senior WordPress & Mobile Product Engineer',
+  title: 'Muhammad Zeeshan Yousaf | Software Engineer — WordPress, PHP, React Native & Shopify',
   description:
-    'Senior Software Engineer with 4+ years of expertise in commercial WordPress software products, OOP PHP plugin architectures, Headless WordPress + React Native mobile apps, Shopify Liquid, API integrations, and AI-assisted rapid product development.',
+    'Experienced Software Engineer with 4+ years of expertise building commercial WordPress software products, modular OOP PHP plugins, Gutenberg blocks, Headless WordPress + React Native mobile apps, and Shopify Liquid storefronts—accelerated by AI-powered engineering workflows.',
   keywords: [
     'Muhammad Zeeshan Yousaf',
-    'Senior Software Engineer',
-    'Senior WordPress & Mobile Product Engineer',
+    'Software Engineer',
+    'WordPress Engineer',
+    'Full-Stack Developer',
     'Commercial WordPress Products',
+    'PHP 8',
     'React Native',
     'Headless WordPress',
     'WordPress REST API',
-    'PHP OOP',
+    'Gutenberg',
     'WooCommerce',
     'Shopify Liquid',
-    'AI-Assisted Development',
-    'QuickBooks API',
-    'Stripe API',
+    'AI-Powered Development',
     'Lahore Pakistan',
   ],
   authors: [{ name: 'Muhammad Zeeshan Yousaf' }],

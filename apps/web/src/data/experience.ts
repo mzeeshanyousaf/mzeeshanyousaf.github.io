@@ -2,54 +2,121 @@ import type { Award, Education, Experience } from '../types/portfolio';
 
 export const experience: Experience[] = [
   {
-    period: '05/2025 — Present',
-    role: 'Senior Software Engineer (WordPress & Mobile Product Engineering)',
+    period: 'May 2025 — Dec 2026',
+    role: 'SE – WordPress Engineer',
     company: 'Amentotech',
-    location: 'Lahore, Pakistan (Hybrid / On-site)',
-    current: true,
+    location: 'Lahore, Punjab, Pakistan · On-site',
+    current: false,
     summary:
-      'Lead product engineer building commercial WordPress software ecosystems—including a full freelance service & job marketplace, a modular platform builder, and a production React Native companion mobile app connected via custom WordPress REST APIs, accelerated with AI-assisted development workflows.',
+      'Architected, developed, and maintained commercial WordPress software products, scalable web platforms, and companion React Native mobile apps—leveraging AI-powered engineering workflows with Claude, Antigravity, and Cursor for rapid development and boilerplate acceleration.',
     achievements: [
-      { value: '100%', label: 'WordPress VIP & PSR-4 Compliance across commercial plugins & REST APIs' },
-      { value: 'Sub-250ms', label: 'Core & REST API TTFB across marketplace, platform builder & mobile clients' },
+      { value: 'Sub-250ms', label: 'Core & REST API TTFB via caching, CDNs & SQL query indexing' },
+      { value: '95+', label: 'Lighthouse performance scores across high-traffic commercial platforms' },
     ],
     responsibilities: [
-      'Freelance Service & Job Marketplace + Platform Builder: Engineered commercial-grade WordPress software products—including an end-to-end freelance service & job marketplace and a modular platform builder connected to WordPress via custom REST APIs and optimized relational data layers.',
-      'Production React Native Companion App: Architected and delivered a full cross-platform React Native mobile app (iOS & Android) synced directly with WordPress via secure REST API endpoints, JWT token authentication, real-time messaging, proposals, and marketplace workflows.',
-      'AI-Assisted Rapid Product Delivery: Integrated AI-assisted engineering workflows into architecture design, API scaffolding, refactoring, and automated QA—dramatically accelerating commercial release cycles while maintaining strict PSR-4 and WordPress VIP standards.',
-      'OOP Plugin & ACF Block Ecosystems: Built modular, object-oriented PHP 8.x plugins with PSR-4 autoloading, dependency injection, and custom Advanced Custom Fields (ACF Pro) block suites, cutting payload bloat across commercial installs.',
-      'Headless WordPress APIs & CI/CD Standards: Designed resilient, versioned WordPress REST API contracts for mobile and third-party SaaS integrations, paired with WPCS linting, code review gates, and automated release pipelines.',
+      'Product & Marketplace Architecture: Engineered commercial WordPress themes, OOP PHP 8+ plugins, modular platform builders, and freelance service & job marketplaces powered by custom REST APIs and headless CMS architectures.',
+      'Cross-Platform Mobile Engineering: Built production-ready React Native mobile applications (iOS & Android) integrated seamlessly with WordPress backends via secure REST APIs for unified web-to-mobile experiences.',
+      'Full-Stack & Gutenberg Development: Developed reactive interfaces and custom Gutenberg blocks using React, TypeScript, modern JavaScript (ES6+), PHP 8+, and Tailwind CSS.',
+      'Performance & Security Hardening: Optimized high-traffic platforms, MySQL queries, and APIs for sub-250ms TTFB and 95+ Lighthouse scores through caching, CDNs, indexing, and security hardening.',
+      'Engineering Standards & DevOps: Enforced WordPress Coding Standards (WPCS/PHPCS), modular OOP design, CI/CD pipelines, Docker, and peer code reviews to keep codebases clean and maintainable.',
+      'AI-Powered Engineering & Delivery: Translated business requirements into technical specs with stakeholders and used AI-powered development workflows (Claude, Antigravity, and Cursor) for rapid prototyping, boilerplate generation, and on-time releases.',
     ],
     stack: [
-      'PHP 8.x (OOP)',
-      'WordPress Core & VIP',
+      'PHP 8+ (OOP)',
+      'WordPress (WPCS/PHPCS)',
       'React Native',
-      'WordPress REST API',
-      'AI-Assisted Workflows',
-      'ACF Pro Blocks',
-      'MySQL Indexing',
-      'Redis Caching',
+      'React & TypeScript',
+      'Gutenberg',
+      'Next.js',
+      'Tailwind CSS',
+      'REST APIs & GraphQL',
+      'Docker & CI/CD',
+      'Claude / Antigravity / Cursor',
     ],
   },
   {
-    period: '10/2022 — 05/2025',
-    role: 'Full-Stack Engineer (WordPress, PHP, Shopify)',
+    period: 'Apr 2024 — May 2025',
+    role: 'Full-Stack Developer | PHP | WordPress | Shopify',
     company: 'Webbuggs',
-    location: 'Lahore, Pakistan',
+    location: 'Lahore, Punjab, Pakistan · On-site',
     summary:
-      'Engineered custom e-commerce pipelines, bespoke WooCommerce/Shopify solutions, and deep financial API automations. Spearheaded performance tuning and zero-downtime cross-platform migrations.',
+      'Maintained and customized Shopify, WordPress, and WooCommerce platforms for global clients—building custom themes, e-commerce automations, payment gateway integrations, and community platforms.',
     achievements: [
-      { value: '−40%', label: 'Server Response Time (Through database query indexing & Redis caching)' },
-      { value: 'Zero', label: 'Data Mismatch (Across $1M+ in automated Stripe & accounting API syncs)' },
+      { value: '−40%', label: 'Page load time reduction through performance tuning & asset optimization' },
+      { value: '+30%', label: 'Workflow efficiency gain via custom WooCommerce automation plugins' },
     ],
     responsibilities: [
-      'Financial & ERP Sync Engines: Built fault-tolerant webhook listeners and bi-directional integration pipelines connecting WooCommerce and custom portals to QuickBooks Online, Xero, Stripe, and Trackabi with automated retry handling.',
-      'Shopify Theme & Liquid Engineering: Developed custom Shopify OS 2.0 themes from scratch using performant Liquid markup, custom schema sections, AJAX mini-carts, and variant selectors without bloated third-party apps.',
-      'Database & Query Optimization: Eradicated high-latency wp_postmeta joins and unindexed queries across multi-thousand SKU stores, dropping checkout and catalog response times by 40%.',
-      'Zero-Downtime Data Migrations: Led complex cross-platform migrations between Shopify and WooCommerce, crafting custom ETL import scripts and comprehensive 301 redirect mappings to guarantee zero organic SEO traffic loss.',
-      'Custom B2B & Checkout Logic: Authored custom WooCommerce extensions handling dynamic wholesale pricing tiers, custom tax rules, and localized multi-currency checkouts.',
+      'Shopify Theme 2.0 Development: Led store builds with subscription models and multi-currency support using Liquid, HTML5, CSS3, and JavaScript for clean, responsive storefronts.',
+      'WooCommerce Enhancements & Integrations: Built custom WooCommerce plugins to automate workflows (+30% efficiency) and integrated payment gateways (Stripe, PayPal) and third-party REST/GraphQL APIs.',
+      'BuddyBoss & Advanced Search Systems: Customized BuddyBoss plugins for a sports community platform and engineered custom search and filtration systems for WordPress.',
+      'Tailwind CSS & Performance Tuning: Converted legacy templates to Tailwind CSS for lightweight responsive designs and improved site performance, reducing page load times by up to 40%.',
+      'Security, Agile Delivery & Training: Hardened sites against SQL injection and XSS vulnerabilities, collaborated in Agile workflows (Git, Jira, ClickUp, Asana), and trained clients on administration and maintenance.',
     ],
-    stack: ['PHP (OOP)', 'Shopify Liquid (OS 2.0)', 'WooCommerce Internals', 'Stripe / QuickBooks APIs', 'MySQL', 'JavaScript (ES6+)', 'Tailwind CSS'],
+    stack: [
+      'PHP',
+      'Shopify Theme 2.0 (Liquid)',
+      'WordPress & WooCommerce',
+      'BuddyBoss',
+      'JavaScript',
+      'Tailwind CSS',
+      'REST APIs & GraphQL',
+      'Stripe & PayPal',
+    ],
+  },
+  {
+    period: 'Jan 2023 — Apr 2024',
+    role: 'Full Stack Developer',
+    company: 'Webbuggs',
+    location: 'Lahore, Punjab, Pakistan · On-site',
+    summary:
+      'Delivered responsive front-end designs, dynamic ACF-driven WordPress architectures, and custom PHP/WooCommerce back-end workflows with strong SEO and performance gains.',
+    achievements: [
+      { value: '−40%', label: 'Page load time reduction via SEO optimization & lightweight theme refactoring' },
+      { value: 'Nov 2023', label: 'Employee of the Month recognized for technical excellence & collaboration' },
+    ],
+    responsibilities: [
+      'Responsive Front-End & Theme Customization: Built responsive, user-focused websites using Elementor, Divi, WPBakery, JavaScript, jQuery, and custom WordPress themes.',
+      'ACF Search & Dynamic Content: Designed custom filtering and search systems using Advanced Custom Fields (ACF), Custom Post Types, and third-party API integrations.',
+      'Custom PHP & WooCommerce Solutions: Built tailored WordPress plugins and back-end PHP solutions to support custom WooCommerce workflows.',
+      'Tailwind Refactoring & SEO Performance: Converted older themes into lightweight, performance-optimized Tailwind CSS layouts and implemented SEO best practices, cutting page load times by 40%.',
+      'Agile Team Collaboration: Delivered projects smoothly across cross-functional teams using Git, Jira, ClickUp, and Asana.',
+    ],
+    stack: [
+      'PHP',
+      'WordPress & WooCommerce',
+      'ACF & CPTs',
+      'Tailwind CSS',
+      'JavaScript & jQuery',
+      'Elementor / Divi / WPBakery',
+      'Git & Jira',
+    ],
+  },
+  {
+    period: 'Oct 2022 — Oct 2023',
+    role: 'Back-End WordPress Developer | PHP',
+    company: 'Webbuggs',
+    location: 'Lahore, Punjab, Pakistan · On-site',
+    summary:
+      'Specialized in back-end WordPress engineering focused on secure object-oriented PHP plugins, WooCommerce payment and order systems, API integrations, and database performance.',
+    achievements: [
+      { value: '−40%', label: 'Server response & page load times via caching and database indexing' },
+      { value: 'Hardened', label: 'OOP PHP backends mitigating SQL injection & XSS vulnerabilities' },
+    ],
+    responsibilities: [
+      'Custom Plugin & WooCommerce Back-End: Built custom WordPress plugins, custom post types, and tailored WooCommerce payment gateway and order management systems.',
+      'Secure OOP PHP Architecture: Automated back-end workflows using object-oriented PHP while addressing security vulnerabilities including SQL injection and XSS attacks.',
+      'API Integrations: Integrated REST APIs and GraphQL endpoints to extend WordPress core and client-specific workflows.',
+      'Performance & Database Indexing: Optimized server response times and reduced page load times by 40% through caching strategies and MySQL database indexing.',
+    ],
+    stack: [
+      'PHP (OOP)',
+      'MySQL',
+      'WordPress Custom Plugins',
+      'WooCommerce',
+      'REST APIs & GraphQL',
+      'Security Hardening',
+      'Git & ClickUp',
+    ],
   },
 ];
 
@@ -63,16 +130,11 @@ export const educationList: Education[] = [
     focus: 'Advanced Database Architectures, Deep Learning, and Distributed Software Engineering',
     honors: [
       {
-        title: 'Employee of the Month (11/2023)',
-        date: '11/2023',
-        description: 'Awarded at Webbuggs for architectural leadership on enterprise client rollouts.'
-      },
-      {
         title: 'Outstanding Presentation Award (06/2022)',
         date: '06/2022',
-        description: 'Recognized for applied deep learning and computer vision research at IUB.'
-      }
-    ]
+        description: 'Recognized for applied deep learning and computer vision research at IUB.',
+      },
+    ],
   },
   {
     degree: 'Bachelor of Science in Computer Science (BSCS)',
@@ -90,7 +152,7 @@ export const awardsList: Award[] = [
     organization: 'Webbuggs',
     date: '11/2023',
     description:
-      'Recognized for outstanding dedication, technical leadership, and lead architecture on high-impact client systems.',
+      'Recognized for outstanding dedication and contributions to company growth—reflecting technical excellence, consistent performance, and collaboration within a high-paced development team.',
   },
   {
     title: 'Outstanding Poster Presentation Award',

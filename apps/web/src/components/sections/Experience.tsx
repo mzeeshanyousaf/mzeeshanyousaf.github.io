@@ -20,7 +20,7 @@ export function Experience() {
             enterprise impact.
           </>
         }
-        description="From architecting commercial WordPress software products, freelance marketplaces, and production React Native companion apps to engineering custom Shopify Liquid storefronts and resilient API pipelines."
+        description="From architecting commercial WordPress software products, marketplaces, and production React Native companion apps at Amentotech to delivering custom Shopify Theme 2.0 storefronts, WooCommerce automations, and scalable PHP backends at Webbuggs."
       />
 
       <ol className="relative mt-16 space-y-10">
@@ -30,7 +30,7 @@ export function Experience() {
         />
 
         {experience.map((job, i) => (
-          <ExperienceItem key={job.company} job={job} index={i} />
+          <ExperienceItem key={`${job.company}-${job.role}-${job.period}`} job={job} index={i} />
         ))}
       </ol>
 

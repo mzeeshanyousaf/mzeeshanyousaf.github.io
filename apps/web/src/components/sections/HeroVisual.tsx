@@ -50,7 +50,7 @@ export function HeroVisual() {
           style={{ x: chipX, y: chipY }}
           className="glass absolute -bottom-6 -left-6 rounded-theme px-4 py-3 font-mono text-[11px] text-muted"
         >
-          <span className="text-accent">Fig. 01</span> — Lahore · SSE Engineer
+          <span className="text-accent">Fig. 01</span> — Lahore · Software Engineer
         </motion.figcaption>
       </figure>
     );

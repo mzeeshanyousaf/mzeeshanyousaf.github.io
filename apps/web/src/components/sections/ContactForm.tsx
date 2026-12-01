@@ -13,7 +13,7 @@ interface Errors {
 }
 
 const LINKEDIN_URL = 'https://www.linkedin.com/in/devzeeshanyousaf';
-const intents = ['Senior / Full-time role', 'WordPress Product / Plugin', 'React Native Mobile App', 'Architecture Advisory'];
+const intents = ['Full-Time Role', 'WordPress Product / Plugin', 'React Native Mobile App', 'Shopify & E-Commerce'];
 const ease = [0.23, 1, 0.32, 1] as const;
 
 export function ContactForm() {
